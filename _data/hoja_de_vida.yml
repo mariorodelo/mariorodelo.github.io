@@ -1,0 +1,60 @@
+perfil: "Contador Público y Economista de la Universidad del Atlántico, Magíster en Tributación de la Universidad Libre de Colombia y Especialista en Finanzas Territoriales de la Universidad del Atlántico. Investigador Asociado (I) reconocido por Minciencias, con énfasis en educación contable, contabilidad, finanzas públicas y tributación."
+
+experiencia:
+  - fecha: "2024 – actualidad"
+    titulo: Docente Tiempo Completo Ocasional
+    lugar: Universidad del Atlántico, Facultad de Ciencias Económicas, Programa de Contaduría Pública
+    detalles:
+      - Coordinador Misional de Extensión y Proyección Social de la Facultad de Ciencias Económicas
+      - Representante del área de tributaria en el Comité Curricular del Programa de Contaduría Pública
+  - fecha: "2023"
+    titulo: Docente Medio Tiempo (julio a diciembre)
+    lugar: Universidad del Atlántico, Facultad de Ciencias Económicas, Programa de Contaduría Pública
+  - fecha: "2022 – 2023"
+    titulo: Docente Catedrático (febrero de 2022 a junio de 2023)
+    lugar: Universidad del Atlántico, Facultad de Ciencias Económicas, Programa de Contaduría Pública
+  - fecha: "2022"
+    titulo: Dirección General de Apoyo Fiscal (DAF)
+    lugar: Ministerio de Hacienda y Crédito Público
+  - fecha: "2022 – 2023"
+    titulo: Auxiliar Contable
+    lugar: Equalizer Inc SAS
+  - fecha: "2020 – 2021"
+    titulo: Asistente Contable
+    lugar: Unidad Investigativa Contable del Atlántico (UNICA)
+
+educacion:
+  - fecha: "2024"
+    titulo: Especialización en Finanzas Territoriales
+    lugar: Universidad del Atlántico
+  - fecha: "2021 – 2023"
+    titulo: Maestría en Tributación
+    lugar: Universidad Libre de Colombia
+  - fecha: "2014 – 2023"
+    titulo: Economía
+    lugar: Universidad del Atlántico
+  - fecha: "2012 – 2020"
+    titulo: Contaduría Pública
+    lugar: Universidad del Atlántico
+
+reconocimientos:
+  - fecha: "Vigente"
+    titulo: Investigador Asociado (I)
+    lugar: Minciencias, Convocatoria 957 de 2024
+  - fecha: "2023"
+    titulo: Distinción de Trabajo Meritoria
+    lugar: Universidad Libre de Colombia
+  - fecha: "2019"
+    titulo: Monografía de grado meritoria
+    lugar: "Universidad del Atlántico. Formación en competencias investigativas de los estudiantes del programa de Contaduría Pública"
+
+formacion:
+  - fecha: "2018"
+    titulo: Diplomado en Docencia Universitaria
+    lugar: Corporación Universitaria Americana
+  - fecha: "2017"
+    titulo: Seminario Normas Internacionales de Información Financiera para PYMES
+    lugar: Unidad Investigativa Contable del Atlántico (UNICA)
+  - fecha: "2015"
+    titulo: Diplomado en Finanzas
+    lugar: Politécnico de Colombia

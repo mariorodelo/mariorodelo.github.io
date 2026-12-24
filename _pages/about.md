@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: Inicio
 permalink: /
 subtitle: "Profesor e Investigador"
 

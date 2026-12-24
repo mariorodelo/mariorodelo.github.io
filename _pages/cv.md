@@ -24,8 +24,10 @@ nav_order: 4
 {% assign secciones = "experiencia|Experiencia,educacion|Educación,reconocimientos|Reconocimientos,formacion|Formación complementaria" | split: "," %}
 {% for s in secciones %}
 {% assign par = s | split: "|" %}
+{% assign clave = par[0] %}
+{% assign filas = hv[clave] %}
 <h2 class="hv-seccion">{{ par[1] }}</h2>
-{% for e in hv[par[0]] %}
+{% for e in filas %}
 <div class="hv-fila"><div class="hv-fecha">{{ e.fecha }}</div><div><div class="hv-titulo">{{ e.titulo }}</div><div>{{ e.lugar }}</div>{% if e.detalles %}<ul>{% for d in e.detalles %}<li>{{ d }}</li>{% endfor %}</ul>{% endif %}</div></div>
 {% endfor %}
 {% endfor %}
